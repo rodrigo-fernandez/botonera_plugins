@@ -18,7 +18,8 @@ class WildflyDeployments(Herramienta):
     
     def run(self):
         print(self.contexto['wildfly_deployments'])
-        comando = f'explorer /n,"{self.contexto['wildfly_deployments']}"'
+        aux = self.contexto['wildfly_deployments']
+        comando = f'explorer /n,"{aux}"'
         print(comando)
         os.system(comando)
         
