@@ -153,7 +153,8 @@ class GenerarUrlApp(Herramienta):
                 self.contexto['barraEstado'].setText(url)
             
             if 'firefox' in self.contexto and self.contexto['firefox']:
-                comando = f'"{self.contexto['firefox']}" -private-window {url}'
+                aux = self.contexto['firefox']
+                comando = f'"{aux}" -private-window {url}'
                 os.system(comando)
         except:
             if 'barraEstado' in self.contexto and self.contexto['barraEstado']:
